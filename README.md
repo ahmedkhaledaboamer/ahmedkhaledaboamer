@@ -1,96 +1,99 @@
-<h1 align="left">Hi, I'm Ahmed Khaled 👋</h1>
-<h3 align="left">Full Stack Developer — React.js · Next.js · Node.js · NestJS · Laravel</h3>
-<img align="right" alt="Coding" width="400" src="https://cdn.dribbble.com/users/1162077/screenshots/3848914/programmer.gif">
+<div align="center">
 
-<p align="left">
-I build fast, scalable SaaS platforms, enterprise systems, and production web applications end to end.
-5 years of experience turning business requirements into production systems across the UAE, Saudi Arabia and Egypt —
-from database design and secure REST/GraphQL APIs to SEO-optimized Next.js frontends, Stripe payments, and workflow automation.
+# Ahmed Khaled
+
+### Full Stack Engineer · SaaS, ERP & High-Performance Web Platforms
+
+<a href="https://portfolio-new-mocha-alpha.vercel.app/"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=18&pause=1200&color=3B82F6&center=true&vCenter=true&width=620&lines=5+years+shipping+production+systems;UAE+%C2%B7+Saudi+Arabia+%C2%B7+Egypt;Next.js+%C2%B7+NestJS+%C2%B7+Node.js+%C2%B7+Laravel;Database+%E2%86%92+API+%E2%86%92+Frontend+%E2%86%92+Deployment" alt="Typing SVG" /></a>
+
+<a href="https://portfolio-new-mocha-alpha.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white" /></a>
+<a href="https://www.linkedin.com/in/ahmed-khaled-6b9385206"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+<a href="mailto:ahmedkhaledq207@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" /></a>
+<img src="https://komarev.com/ghpvc/?username=ahmedkhaledaboamer&style=for-the-badge&color=3B82F6&label=Profile+Views" />
+
+</div>
+
+---
+
+## About
+
+I build **SaaS platforms, enterprise systems and production web applications end to end** — from schema design and secure REST/GraphQL APIs to SEO-optimized Next.js frontends, Stripe payments and workflow automation.
+
+Over **5 years**, I've turned business requirements into running systems for clients across the **UAE, Saudi Arabia and Egypt** — including an ERP used across 3 Dubai branches and a teacher platform serving **10K+ users**.
+
+```ts
+const ahmed = {
+  role: "Full Stack Engineer",
+  focus: ["SaaS & ERP", "Performance-critical Next.js", "Secure backends", "Automation"],
+  backend: ["Node.js", "NestJS", "Express", "Laravel"],
+  frontend: ["React", "Next.js", "TypeScript", "Tailwind"],
+  data: ["MySQL", "MongoDB", "Redis"],
+  languages: ["Arabic", "English"], // ships full RTL products
+  openTo: "Full-time roles & serious freelance projects",
+};
+```
+
+## Tech Stack
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=ts,js,react,nextjs,nodejs,nestjs,express,laravel,php&perline=9" /><br/><br/>
+  <img src="https://skillicons.dev/icons?i=mongodb,mysql,redis,tailwind,redux,vue,electron,firebase,jest&perline=9" /><br/><br/>
+  <img src="https://skillicons.dev/icons?i=git,github,vercel,postman,figma,vscode&perline=6" />
+</p>
+
+## What I Build
+
+| Area | What that means in practice |
+|---|---|
+| **SaaS & ERP** | Role-based access, data-heavy dashboards, multi-branch operations |
+| **SEO-critical sites** | Next.js SSR / SSG / ISR tuned for Core Web Vitals |
+| **Backend & integrations** | NestJS / Node / Laravel, REST & GraphQL, JWT, RBAC, Stripe, background jobs with Redis |
+| **Automation** | n8n workflows, webhooks, AI-assisted lead intake |
+| **Mobile & desktop** | React Native (Expo) and Electron business apps |
+
+## Featured Work
+
+> Most of these are proprietary client systems — descriptions reflect scope and my role.
+
+| Project | Impact | Stack |
+|---|---|---|
+| **Enterprise ERP** — RTA-authorized center | 7 modules (HR, payroll, attendance, workflows, permissions, reporting) across **3 Dubai branches**, branch-level access control | Laravel · MySQL |
+| **Tahder Plus** — teacher productivity suite | **10K+ users**, 30+ tools, integrated with Saudi platforms Madrasati & Nour | React · Node · MongoDB |
+| **Prime Group Platforms** | **5 production Next.js sites**, multi-currency financing portal, 10+ request flows, n8n + AI lead automation | Next.js · TypeScript · n8n |
+| **Salamtak** — home-care marketplace (UAE) | One API powering **4 apps** (mobile, bilingual web, admin, API) with Stripe & RBAC | Node · Redis · React Native |
+| **Sky Gate** — e-commerce | Full store with Stripe, JWT/RBAC, Arabic/English RTL, admin dashboard | Next.js · NestJS · MongoDB |
+| **Makan** — accommodation booking | Coverage across **157 Saudi cities**, Mada/Visa/Mastercard payments | Full stack |
+
+<details>
+<summary><b>More projects</b></summary>
+
+- **School Management System** (desktop) — Electron, React, Node, TypeScript
+- **Pharmacy Management System** — Vue, Inertia, Laravel, MySQL
+- **Royal Care** — e-commerce with RBAC, RTL and Leaflet store locator
+- **Higher Innovation Academy CRM** — leads, students, courses, QR-coded certificates
+- **Task Manager Platform** — React, Redux Toolkit, Tailwind
+
+</details>
+
+## GitHub Activity
+
+<p align="center">
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=ahmedkhaledaboamer&show_icons=true&include_all_commits=true&count_private=true&theme=github_dark&hide_border=true&bg_color=0d1117" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ahmedkhaledaboamer&layout=compact&langs_count=8&theme=github_dark&hide_border=true&bg_color=0d1117" />
+</p>
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=ahmedkhaledaboamer&theme=github-dark-blue&hide_border=true&background=0d1117" />
+</p>
+<p align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=ahmedkhaledaboamer&theme=github-compact&hide_border=true&bg_color=0d1117" />
 </p>
 
 ---
 
-### 🔭 What I Build
+<div align="center">
 
-- **SaaS platforms & ERP systems** — role-based access, data-heavy dashboards, multi-branch operations
-- **Marketing/SEO-critical sites** — Next.js with SSR, SSG, and ISR for measurable performance gains
-- **Backend APIs & integrations** — Node.js/NestJS/Laravel, REST & GraphQL, JWT auth, Stripe, third-party platforms
-- **Internal tools & automation** — n8n workflows, webhooks, and AI-assisted lead intake
-- **Mobile & desktop apps** — React Native (Expo) and Electron.js for business tools
+**Have a product to build or a system to scale? Let's talk.**
+<br/>
+<a href="mailto:ahmedkhaledq207@gmail.com">ahmedkhaledq207@gmail.com</a>
 
-### 🧠 Engineering Focus
-
-- Owning delivery end to end: database design, API design, frontend, deployment
-- Secure, scalable backends: RBAC, JWT, query optimization (indexing, eager loading), background jobs with Redis
-- Performance-first thinking: Core Web Vitals, SSR/SSG/ISR trade-offs, bundle discipline
-- State management chosen per problem (Redux Toolkit / React Query / Zustand), not one-size-fits-all
-- Bilingual Arabic/English products with full RTL support
-
----
-
-<h3 align="left">Languages and Tools:</h3>
-<p align="left">
-  <a href="https://getbootstrap.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bootstrap/bootstrap-plain-wordmark.svg" alt="bootstrap" width="40" height="40"/> </a>
-  <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a>
-  <a href="https://expressjs.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/express/express-original-wordmark.svg" alt="express" width="40" height="40"/> </a>
-  <a href="https://nestjs.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nestjs/nestjs-original.svg" alt="nestjs" width="40" height="40"/> </a>
-  <a href="https://laravel.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/laravel/laravel-original.svg" alt="laravel" width="40" height="40"/> </a>
-  <a href="https://www.figma.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/figma/figma-icon.svg" alt="figma" width="40" height="40"/> </a>
-  <a href="https://firebase.google.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/firebase/firebase-icon.svg" alt="firebase" width="40" height="40"/> </a>
-  <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a>
-  <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a>
-  <a href="https://jestjs.io" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/jestjsio/jestjsio-icon.svg" alt="jest" width="40" height="40"/> </a>
-  <a href="https://www.mongodb.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original-wordmark.svg" alt="mongodb" width="40" height="40"/> </a>
-  <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> </a>
-  <a href="https://redis.io/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/redis/redis-original-wordmark.svg" alt="redis" width="40" height="40"/> </a>
-  <a href="https://nextjs.org/" target="_blank" rel="noreferrer"> <img src="https://cdn.worldvectorlogo.com/logos/nextjs-2.svg" alt="nextjs" width="40" height="40"/> </a>
-  <a href="https://nodejs.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original-wordmark.svg" alt="nodejs" width="40" height="40"/> </a>
-  <a href="https://reactjs.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" alt="react" width="40" height="40"/> </a>
-  <a href="https://redux.js.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/redux/redux-original.svg" alt="redux" width="40" height="40"/> </a>
-  <a href="https://sass-lang.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/sass/sass-original.svg" alt="sass" width="40" height="40"/> </a>
-  <a href="https://tailwindcss.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/tailwindcss/tailwindcss-icon.svg" alt="tailwind" width="40" height="40"/> </a>
-  <a href="https://www.typescriptlang.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg" alt="typescript" width="40" height="40"/> </a>
-</p>
-
-### 💼 Experience Highlights
-
-*Selected work from client and product engineering roles — most are proprietary systems, so descriptions reflect scope and my role rather than public source code.*
-
-**Prime Group Platforms** — *Next.js, TypeScript, n8n*
-Built and deployed 5 production Next.js websites (Financing, Businessmen, Trading, Claims Settlement, SHAZ MLC) with SSR/SSG and technical SEO. Built a multi-step financing portal (3 currencies, request tracking) and 10+ service request flows, and automated lead intake with n8n, webhooks and AI.
-
-**Enterprise ERP System (RTA-Authorized Center, 3 Dubai Branches)** — *Laravel (PHP), MySQL*
-7-module ERP covering HR, payroll, attendance, tasks, workflows, permissions, and reporting, with role-based and branch-specific access control. Optimized APIs and queries (indexing, eager loading) to keep dashboards fast as data grew.
-
-**Task Manager Platform** — *React.js, Redux Toolkit, Tailwind CSS*
-Task management system built on scalable state management and REST API integration for a growing operations team.
-
-**Tahder Plus — Teacher Productivity Suite** — *React, Node.js, Express, MongoDB*
-Full-stack platform with 10K+ users and 30+ tools, integrated with Saudi national education platforms (Madrasati and Nour) for lesson preparation, grade entry and reporting.
-
-**School Management System (Desktop App)** — *Electron.js, Node.js, Express, React.js, TypeScript, Redux Toolkit*
-Cross-platform desktop application for school administration, with REST APIs and role-based dashboards.
-
-**Salamtak — Home Care Marketplace (UAE)** — *Node.js, Express, MongoDB, Redis, React Native (Expo)*
-One backend API powering 4 apps (mobile app, bilingual website, admin dashboard, API) for booking verified home-care nurses, with Stripe payments, RBAC, and background jobs.
-
-**Sky Gate — E-Commerce** — *Next.js, NestJS, MongoDB, Stripe, Tailwind*
-Full store with Stripe payments, JWT/RBAC, Arabic/English RTL, SEO, and an admin dashboard.
-
-**Pharmacy Management System** — *Vue.js, Inertia.js, Laravel, MySQL*
-Full-stack pharmacy operations system spanning inventory, sales, and reporting.
-
-**Notable Independent Projects**
-- **Royal Care** — React, TypeScript, Node.js, Express, MongoDB — e-commerce with JWT auth, RBAC, checkout, RTL, and a Leaflet store locator
-- **Higher Innovation Academy CRM** — React, TypeScript, Node.js, MongoDB — leads, students, courses, and a QR-coded certificate generator
-- **Makan** — accommodation booking across 157 Saudi cities, with Mada/Visa/Mastercard payments
-- **Hedaya** — Next.js, Material UI, REST APIs
-- **Okamel** — React.js, Redux Toolkit, Bootstrap, Axios
-
----
-
-### 📫 Connect
-
-[![LinkedIn](https://img.shields.io/badge/-LinkedIn-0077B5?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ahmed-khaled-6b9385206)
-[![Portfolio](https://img.shields.io/badge/-Portfolio-000000?style=flat&logo=vercel&logoColor=white)](https://portfolio-new-mocha-alpha.vercel.app/)
-[![Email](https://img.shields.io/badge/-Email-D14836?style=flat&logo=gmail&logoColor=white)](mailto:ahmedkhaledq207@gmail.com)
+</div>
