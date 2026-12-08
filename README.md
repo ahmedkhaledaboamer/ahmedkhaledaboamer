@@ -78,14 +78,7 @@ const ahmed = {
 ## GitHub Activity
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=ahmedkhaledaboamer&show_icons=true&include_all_commits=true&count_private=true&theme=github_dark&hide_border=true&bg_color=0d1117" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ahmedkhaledaboamer&layout=compact&langs_count=8&theme=github_dark&hide_border=true&bg_color=0d1117" />
-</p>
-<p align="center">
   <img src="https://streak-stats.demolab.com?user=ahmedkhaledaboamer&theme=github-dark-blue&hide_border=true&background=0d1117" />
-</p>
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=ahmedkhaledaboamer&theme=github-compact&hide_border=true&bg_color=0d1117" />
 </p>
 
 ---
